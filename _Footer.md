@@ -1,1 +1,1 @@
-Copyright (c) 2015 HyperBees Ltd.
+Copyright (c) 2015 Rafał Wiliński
