@@ -18,4 +18,9 @@ Next, navigate to your project files and find `TracelyManager.cs`
 ![Tracely Manager in project hierarchy](http://i59.tinypic.com/b5fsxt.png)
 
 Found? Great. Now, create empty GameObject, rename it to TracelyManager and drag and drop just found script onto GameObject.
+
 ![Tracely GameObject](http://i57.tinypic.com/1z3ork8.png)
+
+Last thing you need to do is fill APIKey variable in `TracelyManager` GameObject. Api Key can be found at `tracely.io/dashboard` in your game setting section.
+
+That's all! Now you are ready to catch all your bugs and exceptions.
