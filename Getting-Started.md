@@ -9,3 +9,8 @@ Let's Start!
 At first, you need to download Tracely SDK from Github. You can download [whole source](https://github.com/Tracely/Tracely-Unity-Android/archive/master.zip) or [just .unitypackage](https://github.com/Tracely/Tracely-Unity-Android/releases/download/0.12/Tracely_0.12_Unity_Android.unitypackage).
 
 After you download this, while having desired project opened, open `Tracely_0.12_Unity_Android.unitypackage` file. Following screen should appear:
+
+![Tracely Package Import](http://i61.tinypic.com/124y4vq.png)
+
+Go on and press import.
+
