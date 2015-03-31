@@ -15,8 +15,7 @@ After you download this, while having desired project opened, open `Tracely_0.12
 Go on and press import. Now you have Tracely imported to your project. 
 
 Next, navigate to your project files and find `TracelyManager.cs`
-[http://i59.tinypic.com/b5fsxt.png](Tracely Manager in project hierarchy)
+![Tracely Manager in project hierarchy](http://i59.tinypic.com/b5fsxt.png)
 
 Found? Great. Now, create empty GameObject, rename it to TracelyManager and drag and drop just found script onto GameObject.
 ![Tracely GameObject](http://i57.tinypic.com/1z3ork8.png)
-
